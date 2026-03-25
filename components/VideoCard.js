@@ -8,9 +8,9 @@ export default function VideoCard({ video }) {
     if (window.instgrm) {
       window.instgrm.Embeds.process()
     }
-    if (window.tiktokEmbed) {
+    /*if (window.tiktokEmbed) {
       window.tiktokEmbed.load()
-    }
+    }*/
   }, [video])
 
   const handleLike = async () => {
@@ -19,7 +19,7 @@ export default function VideoCard({ video }) {
   }
 
   const whatsappLink = `https://wa.me/96550900125?text=${encodeURIComponent(
-    `I want to order ${video.product_name} for ₹${video.price}`
+    `I want to order ${video.product_name} for KWD${video.price}`
   )}`
 
   return (
@@ -33,11 +33,11 @@ export default function VideoCard({ video }) {
         ></blockquote>
       )}
 
-      {video.platform === 'tiktok' && (
+      /*{video.platform === 'tiktok' && (
         <blockquote className="tiktok-embed" cite={video.embed_url}>
           <a href={video.embed_url}></a>
         </blockquote>
-      )}
+      )}*/
 
       <div className="absolute right-4 bottom-24 text-white">
         <button onClick={handleLike}>❤️ {likes}</button>
