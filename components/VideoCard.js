@@ -8,9 +8,7 @@ export default function VideoCard({ video }) {
     if (window.instgrm) {
       window.instgrm.Embeds.process()
     }
-    /*if (window.tiktokEmbed) {
-      window.tiktokEmbed.load()
-    }*/
+    
   }, [video])
 
   const handleLike = async () => {
